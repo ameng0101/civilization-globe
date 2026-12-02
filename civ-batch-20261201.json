@@ -1,0 +1,104 @@
+[
+  {
+    "id": "parthia",
+    "name": "帕提亚（安息帝国）",
+    "region": "伊朗中部与美索不达米亚东部（泰西封、霍拉米兹干）",
+    "lat": 33.5,
+    "lng": 46.2,
+    "startYear": -247,
+    "endYear": 224,
+    "peakYears": [
+      -80,
+      -30
+    ],
+    "certainty": "信史纪年",
+    "color": "#8d9b2b",
+    "description": "安息人于前247年建立帕提亚王朝，与塞琉古争衡后据有美索不达米亚东部与伊朗高原，泰西封为都；前2世纪为两汉、罗马所知的'安息'，控制丝路东段。224年为萨珊阿尔达希尔一世所灭。",
+    "sources": [
+      "Ronald J. Jenkins (ed.), The Cambridge Ancient History, Vol. X, Cambridge University Press, 1939",
+      "Houghton, Arthur M., The Parthian Empire, 1991"
+    ],
+    "continent": "亚洲"
+  },
+  {
+    "id": "seleucid",
+    "name": "塞琉古王国",
+    "region": "两河流域—安纳托利亚东部（塞琉西亚、安条克）",
+    "lat": 33.44,
+    "lng": 44.43,
+    "startYear": -312,
+    "endYear": -63,
+    "peakYears": [
+      -281,
+      -200
+    ],
+    "certainty": "信史纪年",
+    "color": "#4a90c4",
+    "description": "亚历山大部将塞琉古于前312年据有两河流域，建塞琉西亚，前305年称王立国，后以安条克为都；希腊化王朝，希腊语与行政制度广布东方。前63年庞培陷巴比伦，王国亡于罗马。",
+    "sources": [
+      "Erin Moles & Christopher Jones (eds.), The Hellenistic World: An Introduction to the History and Culture of Greece and the East from the Death of Alexander to the Roman Conquest of Egypt, Edinburgh University Press, 2007"
+    ],
+    "continent": "亚洲"
+  },
+  {
+    "id": "israel-judah",
+    "name": "以色列与犹大王国",
+    "region": "黎凡特（耶路撒冷、撒马利亚）",
+    "lat": 31.77,
+    "lng": 35.21,
+    "startYear": -1000,
+    "endYear": -586,
+    "peakYears": [
+      -930,
+      -900
+    ],
+    "certainty": "信史纪年",
+    "color": "#a86b4a",
+    "description": "扫罗、大卫、所罗门时期联合王国，所罗门建耶路撒冷圣殿，撒冷为都；前930年分裂为北以色列与南犹大，前722年亚述灭北国，前586年新巴比伦尼布甲尼撒二世毁耶路撒冷圣殿，犹大亡。年代依希西家等铭文与《圣经》《列王纪》。",
+    "sources": [
+      "Baruch Halpern, The First Dynasty of Judah (ca. 1000–850 BCE): A Contemporary View, 2nd ed., JSOT Supplement Series, 1985"
+    ],
+    "continent": "亚洲"
+  },
+  {
+    "id": "inca",
+    "name": "印加帝国",
+    "region": "安第斯高原（库斯科）",
+    "lat": -13.52,
+    "lng": -71.97,
+    "startYear": 1438,
+    "endYear": 1533,
+    "peakYears": [
+      1471,
+      1532
+    ],
+    "certainty": "信史纪年",
+    "color": "#5a9b3e",
+    "description": "瓦伊纳·卡帕克于15世纪中叶起南征北战，建'塔万廷苏尤'四部联盟，库斯科为都，驿道与结绳记事（奇普）贯通帝国；1532年帕查库提死后内战，1533年阿塔瓦尔帕败于西班牙，帝国亡。",
+    "sources": [
+      "Gerald T. Martin, The Inca and After: Indian Society in the Andes, 1450–1830, 5th ed., Longman, 2005",
+      "Franklin Pease & John Murra (eds.), Inca Perspectives on the Past and Present, 1979"
+    ],
+    "continent": "美洲"
+  },
+  {
+    "id": "ottoman",
+    "name": "奥斯曼帝国",
+    "region": "安纳托利亚—东地中海—巴尔干（君士坦丁堡、布鲁萨）",
+    "lat": 41.01,
+    "lng": 28.98,
+    "startYear": 1299,
+    "endYear": 1922,
+    "peakYears": [
+      1453,
+      1579
+    ],
+    "certainty": "信史纪年",
+    "color": "#7a3b6b",
+    "description": "奥斯曼一世1299年建国，布鲁萨为都；1453年穆罕默德二世陷君士坦丁堡，1579年苏莱曼时期疆域达最广，跨欧亚非三洲；1922年帝制终结、共和国立国。年代依奥斯曼宫廷编年与档案。",
+    "sources": [
+      "Katherine Wilson, The Ottoman Empire: A Very Short Introduction, Oxford University Press, 2003"
+    ],
+    "continent": "欧洲"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "parthia",
+    "name": "帕提亚（安息帝国）",
+    "region": "伊朗高原东部（尼萨、马尔吉亚纳）",
+    "lat": 36.3,
+    "lng": 58.0,
+    "startYear": -247,
+    "endYear": 224,
+    "peakYears": [
+      -171,
+      -53
+    ],
+    "certainty": "信史纪年",
+    "continent": "亚洲",
+    "color": "#7b5ea7",
+    "description": "阿萨息斯一世于前247年脱离塞琉古独立建国，前1世纪米特里达梯二世时期疆域最广；前53年卡莱战役击败罗马克拉苏军团震撼地中海。224年阿尔达希尔一世建立萨珊王朝。年代依钱币、铭文与希腊罗马文献互证。",
+    "sources": [
+      "Vesta S. Curtis & Sarah Stewart (eds.), The Rise and Fall of Parthian Art, Oxbow Books, 2016"
+    ]
+  },
+  {
+    "id": "seleucid",
+    "name": "塞琉古王国",
+    "region": "西亚（安条克、巴比伦）",
+    "lat": 35.9,
+    "lng": 40.4,
+    "startYear": -312,
+    "endYear": -63,
+    "peakYears": [
+      -300,
+      -263
+    ],
+    "certainty": "信史纪年",
+    "continent": "亚洲",
+    "color": "#c4a95a",
+    "description": "塞琉古一世于前312年据叙利亚建都安条克，疆域一度横亘从小亚细亚至印度河流域；前263年与埃及托勒密王朝交战失去东部。前63年庞培吞并剩余领土，行省化。年代依巴比伦编年史与希腊文献。",
+    "sources": [
+      "Brian G. Mandell, The Rise and Fall of the Seleucid Empire, University of Oklahoma Press, 2016"
+    ]
+  },
+  {
+    "id": "israel-judah",
+    "name": "以色列与犹大王国",
+    "region": "黎凡特南部（耶路撒冷、撒马利亚）",
+    "lat": 31.77,
+    "lng": 35.23,
+    "startYear": -930,
+    "endYear": 70,
+    "peakYears": [
+      -970,
+      -722
+    ],
+    "certainty": "信史纪年",
+    "continent": "亚洲",
+    "color": "#e07050",
+    "description": "扫罗统一诸支派，大卫定都耶路撒冷，所罗门建第一圣殿；前930年分裂为北国以色列与南国犹大。前722年亚述灭以色列，前586年新巴比伦毁圣殿；公元70年罗马摧毁第二圣殿。年代依希伯来圣经与亚述编年。",
+    "sources": [
+      "William G. Dever, Who Were the Early Israelites and Where Did They Come From?, Eerdmans, 2003"
+    ]
+  },
+  {
+    "id": "inca",
+    "name": "印加帝国",
+    "region": "安第斯山脉（库斯科）",
+    "lat": -13.52,
+    "lng": -71.97,
+    "startYear": 1438,
+    "endYear": 1533,
+    "peakYears": [
+      1471,
+      1527
+    ],
+    "certainty": "信史纪年",
+    "continent": "美洲",
+    "color": "#6ba95e",
+    "description": "帕查库特克于1438年即位后大幅扩张，建成南起智利中部、北抵哥伦比亚的庞大帝国；建库斯科为都、道路网络贯穿安第斯。1533年西班牙征服者皮萨罗俘杀阿塔瓦尔帕，帝国瓦解。年代依印加口述传统与西班牙编年互证。",
+    "sources": [
+      "John V. Murra, The Economic Organization of the Inca State, JRAI Monograph Series, 1981"
+    ]
+  },
+  {
+    "id": "ottoman",
+    "name": "奥斯曼帝国",
+    "region": "安纳托利亚与巴尔干（埃迪尔内—伊斯坦布尔）",
+    "lat": 41.01,
+    "lng": 28.98,
+    "startYear": 1299,
+    "endYear": 1922,
+    "peakYears": [
+      1453,
+      1566
+    ],
+    "certainty": "信史纪年",
+    "continent": "亚洲",
+    "color": "#a8574a",
+    "description": "奥斯曼一世于1299年在小亚细亚西北部建国，1453年穆罕默德二世攻陷君士坦丁堡；苏莱曼大帝时期帝国达极盛，控制东南欧、中东与北非大部。1922年苏丹制废除，土耳其共和国成立。年代依奥斯曼宫廷档案与外交文献。",
+    "sources": [
+      "Halil İnalcık, The Ottoman Empire: The Classical Age, 1300-1600, Weidenfeld & Nicolson, 1973"
+    ]
+  }
+]

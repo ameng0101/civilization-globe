@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# 16MB 无损母带，仅本地留存，不上传仓库（线上用同内容的 civ-theme.mp3）
+public/audio/civ-theme.wav
