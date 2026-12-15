@@ -1099,5 +1099,85 @@
       "Taddesse Tamrat, Church and State in Ethiopia 1270–1527, Clarendon Press, 1972"
     ],
     "continent": "非洲"
+  },
+  {
+    "id": "parthia",
+    "name": "帕提亚（安息帝国）",
+    "region": "伊朗高原东部（尼萨、赫卡托米纳城）",
+    "lat": 37.95,
+    "lng": 58.2,
+    "startYear": -247,
+    "endYear": 224,
+    "peakYears": [
+      -91,
+      53
+    ],
+    "certainty": "信史纪年",
+    "color": "#6e5b9e",
+    "description": "阿萨息斯一世约前247年脱离塞琉古自立，立都尼萨；米特里达梯一世、米特里达梯二世两朝疆域最广，控丝绸之路中段。前53年卡莱之战击溃罗马克拉苏军团。224年阿尔达希尔一世建萨珊，安息亡。年代依钱币、铭文与希腊罗马文献互证。",
+    "sources": [
+      "Vesta Sarkhosh Curtis & Sarah Stewart (eds.), The Age of the Parthians (The Idea of Iran, Vol. II), I.B. Tauris, 2007"
+    ],
+    "continent": "亚洲"
+  },
+  {
+    "id": "seleucid",
+    "name": "塞琉古王国",
+    "region": "西亚（安条克、巴比伦）",
+    "lat": 36.2,
+    "lng": 36.16,
+    "startYear": -312,
+    "endYear": -63,
+    "peakYears": [
+      -300,
+      -263
+    ],
+    "certainty": "信史纪年",
+    "color": "#b8963f",
+    "description": "塞琉古一世前312年据巴比伦、后取叙利亚，约前300年建都安条克，疆域自小亚细亚横亘至印度河流域，广建希腊化城邦。前3世纪中叶巴克特里亚与帕提亚相继独立，东部渐失；前63年庞培废末王，改为罗马行省。年代依巴比伦编年史与希腊文献互证。",
+    "sources": [
+      "John D. Grainger, The Rise of the Seleukid Empire (323-223 BC), Pen & Sword, 2014"
+    ],
+    "continent": "亚洲"
+  },
+  {
+    "id": "israel-judah",
+    "name": "以色列与犹大王国",
+    "region": "黎凡特南部（耶路撒冷、撒马利亚）",
+    "lat": 31.77,
+    "lng": 35.23,
+    "startYear": -930,
+    "endYear": 70,
+    "peakYears": [
+      -930,
+      -722
+    ],
+    "certainty": "信史纪年",
+    "color": "#d96b4f",
+    "description": "前930年所罗门之后王国分裂：北国以色列都撒马利亚，南国犹大都耶路撒冷。前722年亚述萨尔贡二世灭北国，前586年新巴比伦毁第一圣殿、犹大被掳；公元70年罗马毁第二圣殿，犹太战争终结。年代依亚述编年、米沙石碑、但丘石碑与希伯来圣经互证。",
+    "sources": [
+      "J. Maxwell Miller & John H. Hayes, A History of Ancient Israel and Judah (2nd ed.), Westminster John Knox Press, 2006"
+    ],
+    "continent": "亚洲"
+  },
+  {
+    "id": "inca",
+    "name": "印加帝国",
+    "region": "安第斯山脉（库斯科）",
+    "lat": -13.52,
+    "lng": -71.97,
+    "startYear": 1438,
+    "endYear": 1533,
+    "peakYears": [
+      1471,
+      1527
+    ],
+    "certainty": "信史纪年",
+    "color": "#3f9d6b",
+    "description": "帕查库特克1438年即位后大举扩张，以库斯科为都，道路网络纵贯安第斯，南抵智利中部、北抵哥伦比亚；以米塔劳役与库丘储粮体系支撑庞大疆域。1533年皮萨罗俘杀阿塔瓦尔帕，帝国瓦解。1438年系编年传统纪年，年代依印加口述传统与西班牙编年互证。",
+    "sources": [
+      "John V. Murra, The Economic Organization of the Inka State, JAI Press, 1980"
+    ],
+    "continent": "美洲"
   }
 ]
