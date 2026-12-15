@@ -42,6 +42,30 @@ const VISUALS = {
   decline: { alt: 0.006, radius: 1.0, alpha: 0.68 }
 };
 
+// 同址文明去重叠：不同朝代常共用同一都城坐标（如拜占庭与奥斯曼同用君士坦丁堡），
+// 同屏出现时会叠成一个点。此处只在渲染层把同坐标的同时在场条目沿小圆周错开约 0.38°，
+// 数据文件中的经纬度保持史学原值不动。
+const DECOLLIDE_DEG = 0.38;
+
+function decollide(list) {
+  const buckets = new Map();
+  list.forEach((p) => {
+    const key = `${p.lat.toFixed(2)},${p.lng.toFixed(2)}`;
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push(p);
+  });
+  buckets.forEach((arr) => {
+    if (arr.length < 2) return;
+    const lngScale = 1 / Math.max(0.25, Math.cos((arr[0].lat * Math.PI) / 180));
+    arr.forEach((p, i) => {
+      const ang = (2 * Math.PI * i) / arr.length - Math.PI / 2;
+      p.lat = Number((p.lat + Math.sin(ang) * DECOLLIDE_DEG).toFixed(3));
+      p.lng = Number((p.lng + Math.cos(ang) * DECOLLIDE_DEG * lngScale).toFixed(3));
+    });
+  });
+  return list;
+}
+
 export default function App() {
   const initialYear = (() => {
     const q = Number(new URLSearchParams(window.location.search).get('year'));
@@ -109,24 +133,26 @@ export default function App() {
 
   const points = useMemo(
     () =>
-      civs
-        .map((c) => {
-          const status = statusOf(c, year);
-          if (status === 'absent') return null;
-          const v = VISUALS[status];
-          const legendary = c.certainty === '传说估算';
-          const flashing = c.id === flashId;
-          return {
-            ...c,
-            rawColor: c.color,
-            status,
-            alt: v.alt * (legendary ? 0.85 : 1) * (flashing ? 1.25 : 1),
-            radius: v.radius * (legendary ? 0.95 : 1) * (flashing ? 1.55 : 1),
-            color: hexToRgba(c.color, legendary ? v.alpha * 0.62 : v.alpha),
-            label: `<div class="globe-tip"><b>${c.name}</b><br/>${c.certainty}</div>`
-          };
-        })
-        .filter(Boolean),
+      decollide(
+        civs
+          .map((c) => {
+            const status = statusOf(c, year);
+            if (status === 'absent') return null;
+            const v = VISUALS[status];
+            const legendary = c.certainty === '传说估算';
+            const flashing = c.id === flashId;
+            return {
+              ...c,
+              rawColor: c.color,
+              status,
+              alt: v.alt * (legendary ? 0.85 : 1) * (flashing ? 1.25 : 1),
+              radius: v.radius * (legendary ? 0.95 : 1) * (flashing ? 1.55 : 1),
+              color: hexToRgba(c.color, legendary ? v.alpha * 0.62 : v.alpha),
+              label: `<div class="globe-tip"><b>${c.name}</b><br/>${c.certainty}</div>`
+            };
+          })
+          .filter(Boolean)
+      ),
     [civs, year, flashId]
   );
 
