@@ -130,6 +130,7 @@ node scripts/validate-data.mjs
 | 腓尼基 | 亚洲 | 前 1200—前 539 | 信史纪年 | María Eugenia Aubet, The Phoenicians and the West, 2nd ed., Cambridge University Press, 2001 |
 | 奥尔梅克 | 美洲 | 前 1200—前 400 | 考古测年 | Michael D. Coe, Javier Urcid & Rex Koontz, Mexico: From the Olmecs to the Aztecs, 8th ed., Thames & Hudson, 2019 |
 | 西周 | 中国 | 前 1046—前 771 | 信史纪年 | Li Feng, Landscape and Power in Early China, 1045-771 BC, Cambridge University Press, 2006 |
+| 以色列与犹大王国 | 亚洲 | 前 930—公元 70 | 信史纪年 | J. Maxwell Miller & John H. Hayes, A History of Ancient Israel and Judah (2nd ed.), Westminster John Knox Press, 2006 |
 | 亚述（新亚述帝国） | 亚洲 | 前 911—前 609 | 信史纪年 | Mario Liverani, Assyria: The Imperial Mission, Eisenbrauns, 2017 |
 | 迦太基 | 非洲 | 前 814—前 146 | 信史纪年 | Richard Miles, Carthage Must Be Destroyed, Penguin, 2010 |
 | 斯基泰 | 欧洲 | 前 800—前 200 | 考古测年 | Barry Cunliffe, The Scythians: Nomad Warriors of the Steppe, Oxford University Press, 2019 |
@@ -140,6 +141,8 @@ node scripts/validate-data.mjs
 | 新巴比伦（迦勒底王朝） | 亚洲 | 前 626—前 539 | 信史纪年 | Paul-Alain Beaulieu, A History of Babylon, 2200 BC–AD 75, Wiley-Blackwell, 2018 |
 | 波斯阿契美尼德 | 亚洲 | 前 550—前 330 | 信史纪年 | Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire, Eisenbrauns, 2002 |
 | 孔雀王朝 | 亚洲 | 前 322—前 185 | 信史纪年 | Romila Thapar, Asoka and the Decline of the Mauryas, 3rd ed., Oxford University Press, 2012 |
+| 塞琉古王国 | 亚洲 | 前 312—前 63 | 信史纪年 | John D. Grainger, The Rise of the Seleukid Empire (323-223 BC), Pen & Sword, 2014 |
+| 帕提亚（安息帝国） | 亚洲 | 前 247—公元 224 | 信史纪年 | Vesta Sarkhosh Curtis & Sarah Stewart (eds.), The Age of the Parthians (The Idea of Iran, Vol. II), I.B. Tauris, 2007 |
 | 秦 | 中国 | 前 221—前 206 | 信史纪年 | Mark Edward Lewis, The Early Chinese Empires: Qin and Han, Belknap Press of Harvard University Press, 2007 |
 | 匈奴 | 亚洲 | 前 209—公元 90 | 信史纪年 | Nicola Di Cosmo, Ancient China and Its Enemies, Cambridge University Press, 2002 |
 | 西汉 | 中国 | 前 202—公元 8 | 信史纪年 | Mark Edward Lewis, The Early Chinese Empires: Qin and Han, Belknap Press of Harvard University Press, 2007 |
@@ -166,6 +169,7 @@ node scripts/validate-data.mjs
 | 阿兹特克 | 美洲 | 公元 1325—1521 | 信史纪年 | M. E. Smith, The Aztecs (2nd ed.), Blackwell Publishing, 2003 |
 | 明（南京） | 中国 | 公元 1368—1421 | 信史纪年 | Frederick W. Mote, Imperial China 900-1800, Harvard University Press, 1999 |
 | 明（北京） | 中国 | 公元 1421—1644 | 信史纪年 | Frederick W. Mote, Imperial China 900-1800, Harvard University Press, 1999 |
+| 印加帝国 | 美洲 | 公元 1438—1533 | 信史纪年 | John V. Murra, The Economic Organization of the Inka State, JAI Press, 1980 |
 | 莫卧儿帝国 | 亚洲 | 公元 1526—1857 | 信史纪年 | John F. Richards, The Mughal Empire, New Cambridge History of India I.5, Cambridge University Press, 1993 |
 | 江户幕府 | 亚洲 | 公元 1603—1868 | 信史纪年 | John W. Hall (ed.), The Cambridge History of Japan, Vol. 4: Early Modern Japan, Cambridge University Press, 1991 |
 | 清 | 中国 | 公元 1644—1912 | 信史纪年 | 《清史稿》本纪一至二十五，中华书局点校本；Willard J. Peterson (ed.), The Cambridge History of China, Vol. 9, Part 1, Cambridge University Press, 2016 |
